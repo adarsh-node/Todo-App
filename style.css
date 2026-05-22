@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #121212;
+  color: white;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.container {
+  width: 400px;
+}
+
+.input-section {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  padding: 10px;
+  cursor: pointer;
+}
+
+li {
+  margin: 10px;
+  background: #1e1e1e;
+  padding: 10px;            
+  display: flex;
+  justify-content: space-between; 
+  list-style: none;
+}
+
+#taskList {
+    padding-left: 0px;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
